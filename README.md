@@ -82,3 +82,68 @@ I build backend services, REST APIs, and database-driven applications. I enjoy s
   <img src="https://streak-stats.demolab.com?user=breodoyo&theme=dark&hide_border=true&background=0D1117&ring=C9A227&fire=C9A227&currStreakLabel=C9A227&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Contribution Streak" />
 
 </div>
+
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🌍 Soulwe</h3>
+      <p align="center">
+        A culturally aware mental health companion for East Africa, featuring anonymous peer support, AI-assisted journaling and wellness tools.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/breodoyo/Soulwe">Repository</a> ·
+        <a href="https://soulwe.vercel.app">Live Site</a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">⚙️ Niavo</h3>
+      <p align="center">
+        An execution platform that helps organizations manage work requests, assignments and customizable workflows.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/breodoyo/Niavo">Repository</a> ·
+        <a href="https://niavo.vercel.app">Live Site</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">💬 Forum</h3>
+      <p align="center">
+        A responsive Go web forum with authentication, categorized discussions, comments and reactions.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/breodoyo/forum">Repository</a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🚀 Silica Station</h3>
+      <p align="center">
+        Project description and technologies to be added after repository verification.
+      </p>
+    </td>
+  </tr>
+</table>
+
