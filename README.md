@@ -138,12 +138,23 @@ I build backend services, REST APIs, and database-driven applications. I enjoy s
         <a href="https://github.com/breodoyo/forum">Repository</a>
       </p>
     </td>
-    <td width="50%">
-      <h3 align="center">🚀 Silica Station</h3>
-      <p align="center">
-        Project description and technologies to be added after repository verification.
-      </p>
-    </td>
+   
+<td width="50%">
+  <h3 align="center">🎵 Groupie Tracker</h3>
+  <p align="center">
+    A Go web application that explores music artists, their profiles, concert histories and locations through interactive data visualizations.
+  </p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  </p>
+  <p align="center">
+    <a href="https://github.com/breodoyo/groupie-tracker">Repository</a>
+  </p>
+</td>
+
   </tr>
 </table>
 
